@@ -7,6 +7,6 @@ module.exports = merge(common, {
   devServer: {
     static: './dist', // serve files from dist
     hot: true,
+    open: true, // auto open in browser
   },
 });
-
